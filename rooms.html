@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | Hotel Seven Star</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-star"></i> SevenStar</a>
+            <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="rooms.html" style="color: var(--accent);">Rooms & Suites</a>
+                <a href="amenities.html">Amenities</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="rooms.html" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="background-image: linear-gradient(rgba(11, 37, 69, 0.8), rgba(11, 37, 69, 0.9)), url('https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1920&q=80');">
+        <div class="container">
+            <h1 class="page-title">Our Rooms & Suites</h1>
+            <p class="section-subtitle" style="color: #e5e7eb;">Choose from our budget-friendly yet premium rooms designed for ultimate comfort.</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="section section-offwhite">
+        <div class="container">
+            
+            <!-- Filters Bar -->
+            <div class="filters-bar reveal">
+                <select name="type">
+                    <option value="">Any Room Type</option>
+                    <option value="single">Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="family">Family Suite</option>
+                </select>
+                <select name="guests">
+                    <option value="">Any Guests</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 Persons</option>
+                    <option value="3">3 Persons</option>
+                    <option value="4+">4+ Persons</option>
+                </select>
+                <select name="sort">
+                    <option value="recommended">Sort by Recommended</option>
+                    <option value="price_low">Price: Low to High</option>
+                    <option value="price_high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <!-- All Rooms Grid -->
+            <div class="rooms-grid stagger-children" style="margin-top: 60px;">
+                
+                <!-- Room 1 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag">Best Seller</span>
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80" alt="Premium Double Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Premium Double Room</h3>
+                        <div class="room-price">Tk 3,500 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Max 2</span>
+                            <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#" class="room-link">Gallery & Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#" class="btn btn-primary" onclick="alert('Booking functionality would open here!')">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag" style="background:#28a745;">Great Value</span>
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80" alt="Standard Single Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Standard Single Room</h3>
+                        <div class="room-price">Tk 2,000 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 Single Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Max 1</span>
+                            <span><i class="fa-solid fa-tv"></i> TV</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#" class="room-link">Gallery & Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80" alt="Deluxe Twin Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Deluxe Twin Room</h3>
+                        <div class="room-price">Tk 3,000 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 Single Beds</span>
+                            <span><i class="fa-solid fa-user"></i> Max 2</span>
+                            <span><i class="fa-solid fa-wind"></i> AC</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#" class="room-link">Gallery & Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag" style="background:#6f42c1;">Luxury</span>
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80" alt="Family Suite" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Family Suite</h3>
+                        <div class="room-price">Tk 5,500 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 King Beds</span>
+                            <span><i class="fa-solid fa-user"></i> Max 4</span>
+                            <span><i class="fa-solid fa-city"></i> City View</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#" class="room-link">Gallery & Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Room 5 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80" alt="Executive Suite" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Executive Suite</h3>
+                        <div class="room-price">Tk 7,000 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed + Sofa</span>
+                            <span><i class="fa-solid fa-user"></i> Max 3</span>
+                            <span><i class="fa-solid fa-mug-hot"></i> Mini Bar</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="#" class="room-link">Gallery & Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3><i class="fa-solid fa-star"></i> SevenStar</h3>
+                    <p>Experience unmatched comfort and style at the most affordable rates in Dhaka. Your premium stay awaits.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> House-XX, Road-XX, Dhaka</li>
+                        <li><i class="fa-solid fa-phone"></i> +880 1234-567890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hotel Seven Star. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

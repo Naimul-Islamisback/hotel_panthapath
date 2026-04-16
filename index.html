@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Panthapath | Comfortable Stay in Dhaka</title>
+    <!-- Google Fonts loaded from CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-star"></i> Panthapath</a>
+            <button class="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="amenities.html">Amenities</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="rooms.html" class="btn btn-primary">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Comfortable Stay in the Heart of Dhaka</h1>
+            <p class="hero-subtitle">Experience premium comfort at budget-friendly prices. Clean rooms, free WiFi, and unmatched hospitality.</p>
+            <div class="hero-cta">
+                <a href="rooms.html" class="btn btn-primary">Book Now</a>
+                <a href="rooms.html" class="btn btn-secondary">View Rooms</a>
+            </div>
+        </div>
+        
+        <!-- Booking Widget Overlay -->
+        <div class="booking-widget-wrapper">
+            <div class="container">
+                <form class="booking-widget" action="rooms.html" method="GET">
+                    <div class="booking-field">
+                        <label for="checkin">Check-in</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="checkout">Check-out</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                    <div class="booking-field">
+                        <label for="guests">Guests</label>
+                        <select id="guests" name="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary booking-btn">Check Availability</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trust Signals Section (Off-White Background) -->
+    <section class="section section-offwhite" style="padding-top: 120px;">
+        <div class="container">
+            <div class="features-grid stagger-children">
+                <div class="feature-card reveal">
+                    <i class="fa-solid fa-wifi feature-icon"></i>
+                    <h3 class="feature-title">Free Fast WiFi</h3>
+                    <p class="feature-desc">Stay connected with our complimentary high-speed internet access in all areas.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa-solid fa-snowflake feature-icon"></i>
+                    <h3 class="feature-title">AC Rooms</h3>
+                    <p class="feature-desc">Beat the heat with our premium climate-controlled comfortable rooms.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa-solid fa-location-dot feature-icon"></i>
+                    <h3 class="feature-title">Prime Location</h3>
+                    <p class="feature-desc">Situated in the heart of Dhaka, perfectly accessible for both business and leisure.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa-solid fa-tags feature-icon"></i>
+                    <h3 class="feature-title">Affordable Pricing</h3>
+                    <p class="feature-desc">Experience sheer luxury and cleanliness without breaking your budget constraint.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Rooms Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Find Your Perfect Room</h2>
+                <p class="section-subtitle">Discover our hand-picked selection of top-selling rooms designed to make your stay unforgettable.</p>
+            </div>
+            
+            <div class="rooms-grid stagger-children">
+                <!-- Room 1 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag">Popular</span>
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80" alt="Premium Double Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Premium Double Room</h3>
+                        <div class="room-price">Tk 3,500 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Max 2</span>
+                            <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html" class="room-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="rooms.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag">Value</span>
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80" alt="Standard Single Room" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Standard Single Room</h3>
+                        <div class="room-price">Tk 2,000 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 Single Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Max 1</span>
+                            <span><i class="fa-solid fa-tv"></i> TV</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html" class="room-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="rooms.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card reveal">
+                    <div class="room-img-container">
+                        <span class="room-tag">Family</span>
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80" alt="Family Suite" class="room-img">
+                    </div>
+                    <div class="room-details">
+                        <h3 class="room-title">Family Suite</h3>
+                        <div class="room-price">Tk 5,500 <span>/ night</span></div>
+                        <div class="room-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 King Beds</span>
+                            <span><i class="fa-solid fa-user"></i> Max 4</span>
+                            <span><i class="fa-solid fa-city"></i> City View</span>
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html" class="room-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="rooms.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="rooms.html" class="btn btn-outline">View All Rooms</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="section section-offwhite">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-images reveal-left">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80" alt="Hotel Lobby" class="split-img split-img-large">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=500&q=80" alt="Clean Bathroom" class="split-img">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80" alt="Friendly Staff" class="split-img">
+                </div>
+                <div class="split-content reveal-right">
+                    <h2>Your Comfort is Our Priority</h2>
+                    <p>At Hotel Panthapath, we believe that luxury and comfort should be accessible. Our newly renovated hotel offers a sanctuary in the bustling heart of Dhaka, specifically tailored for travelers who appreciate cleanliness, great service, and fantastic value.</p>
+                    
+                    <ul class="benefit-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Spotlessly clean, hygienic rooms</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Friendly and attentive 24/7 staff support</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Convenient central Dhaka location</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Best price guarantee for direct bookings</li>
+                    </ul>
+                    
+                    <a href="about.html" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section section-dark" style="text-align: center; padding: 100px 20px;">
+        <div class="container">
+            <h2 style="font-size: 3rem; margin-bottom: 20px;">Book Your Stay Today</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 40px; color: #abc;">Don't miss out on the best prices in Dhaka. Reserve your premium room in minutes.</p>
+            <a href="rooms.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 16px 40px;">Reserve Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3><i class="fa-solid fa-star"></i> Panthapath </h3>
+                    <p>Experience unmatched comfort and style at the most affordable rates in Dhaka. Your premium stay awaits.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> House-XX, Road-XX, <br>Dhaka, Bangladesh</li>
+                        <li><i class="fa-solid fa-phone"></i> +880 1234-567890</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@hotelpanthapath.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hotel Panthapath. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
